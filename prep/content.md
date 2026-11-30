@@ -34,4 +34,15 @@ Topic: **Chemistry**
   * Creativity, finding a way even without any clue on what to do and somehow still finds a way to solve the conflict which is **key** to experiemnts.
 ## Part B: possible future technology
 **Automatic filter scanner**
- * This scanner can scan rather or not if any bad chemical or germs are in a water or a specific liquid. The scanner can help majority of people by drinking safe and healthy water and consume other liquids with no doubt. This would make people's death risk even decrease because of the filter scanner, it boosts human's population. 
+ * This scanner can scan rather or not if any bad chemical or germs are in a water or a specific liquid. The scanner can help majority of people by drinking safe and healthy water and consume other liquids with no doubt. This would make people's death risk even decrease because of the filter scanner, it boosts human's population.
+    * Detects chemicals
+    * Removes any substance that harms your body
+    * Clean and fresh water
+    * Gives before & after results
+    * Displays water quality
+    * Reduce water pollution risks
+    * Checks water color
+    * Detects meta;
+    * Digital screen to identity the quality of the water
+    * Voice alert to alert the person who is consuming the liquid
+    * Shuts down if serious/danger if water needs better treatment
