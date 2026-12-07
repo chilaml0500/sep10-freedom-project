@@ -42,7 +42,7 @@ Topic: **Chemistry**
     * Displays water quality
     * Reduce water pollution risks
     * Checks water color
-    * Detects meta;
+    * Detects metal
     * Digital screen to identity the quality of the water
     * Voice alert to alert the person who is consuming the liquid
     * Shuts down if serious/danger if water needs better treatment
