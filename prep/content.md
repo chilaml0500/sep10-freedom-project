@@ -47,5 +47,5 @@ Topic: **Chemistry**
     * Voice alert to alert the person who is consuming the liquid
     * Shuts down if serious/danger if water needs better treatment
      <img width="350" height="350" alt="smartwaterbottle" src="https://www.waterbottle.tech/wp-content/uploads/2025/04/Smart-Water-Bottle-With-Intake-Record-Monitoring-Reminder-APP-Bluetooth-TFT-Temperature-Display-S11400A83-2-1.jpg">
-     <img width="300" height="300" alt="cleanwater" src="https://www.waterbottle.tech/wp-content/uploads/2025/04/Smart-Water-Bottle-With-Intake-Record-Monitoring-Reminder-APP-Bluetooth-TFT-Temperature-Display-S11400A83-3.jpg">
+     <img width="350" height="350" alt="cleanwater" src="https://www.waterbottle.tech/wp-content/uploads/2025/04/Smart-Water-Bottle-With-Intake-Record-Monitoring-Reminder-APP-Bluetooth-TFT-Temperature-Display-S11400A83-3.jpg">
 
