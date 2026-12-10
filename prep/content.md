@@ -33,8 +33,8 @@ Topic: **Chemistry**
   * Time management, a significantly skill to use time wisely due to time limits.
   * Creativity, finding a way even without any clue on what to do and somehow still finds a way to solve the conflict which is **key** to experiemnts.
 ## Part B: possible future technology
-**Automatic filter scanner**
- * This scanner can scan rather or not if any bad chemical or germs are in a water or a specific liquid. The scanner can help majority of people by drinking safe and healthy water and consume other liquids with no doubt. This would make people's death risk even decrease because of the filter scanner, it boosts human's population.
+**Safety stainless waterbottle**
+ * This water bottle's system can scan rather or not if any bad chemical or germs are in water or a specific liquid. The scanner can help majority of people by drinking safe and healthy water and consume other liquids with no doubt. This would make people's death risk even decrease because of the filter scanner, it boosts human's population.
     * Detects chemicals
     * Removes any substance that harms your body
     * Clean and fresh water
@@ -46,5 +46,6 @@ Topic: **Chemistry**
     * Digital screen to identity the quality of the water
     * Voice alert to alert the person who is consuming the liquid
     * Shuts down if serious/danger if water needs better treatment
-     <img width="350" height="350" alt="smartwaterbottle " src="https://www.waterbottle.tech/wp-content/uploads/2025/04/Smart-Water-Bottle-With-Intake-Record-Monitoring-Reminder-APP-Bluetooth-TFT-Temperature-Display-S11400A83-2-1.jpg">
+     <img width="350" height="350" alt="smartwaterbottle" src="https://www.waterbottle.tech/wp-content/uploads/2025/04/Smart-Water-Bottle-With-Intake-Record-Monitoring-Reminder-APP-Bluetooth-TFT-Temperature-Display-S11400A83-2-1.jpg">
+     <img width="300" height="300" alt="cleanwater" src="https://www.waterbottle.tech/wp-content/uploads/2025/04/Smart-Water-Bottle-With-Intake-Record-Monitoring-Reminder-APP-Bluetooth-TFT-Temperature-Display-S11400A83-3.jpg">
 
