@@ -46,4 +46,4 @@ Topic: **Chemistry**
     * Digital screen to identity the quality of the water
     * Voice alert to alert the person who is consuming the liquid
     * Shuts down if serious/danger if water needs better treatment
-  <a href"href="https://www.waterbottle.tech/wp-content/uploads/2025/04/Smart-Water-Bottle-With-Intake-Record-Monitoring-Reminder-APP-Bluetooth-TFT-Temperature-Display-S11400A83-2-1.jpg" <a>
+  <a href="https://www.waterbottle.tech/wp-content/uploads/2025/04/Smart-Water-Bottle-With-Intake-Record-Monitoring-Reminder-APP-Bluetooth-TFT-Temperature-Display-S11400A83-2-1.jpg"> <a>
