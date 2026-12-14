@@ -32,6 +32,7 @@ Topic: **Chemistry**
   * Analyzing, a key skill to review/analyze the situation during experiment on what to do next.
   * Time management, a significantly skill to use time wisely due to time limits.
   * Creativity, finding a way even without any clue on what to do and somehow still finds a way to solve the conflict which is **key** to experiemnts.
+ * Chemist uses tubes, safety goggles, clean hat, and etc. Chemist uses these tools in lab because it's for experiment, and how they resulted in and these can help with their safety in lab in case of accidents.
 ## Part B: possible future technology
 **Safety stainless digital waterbottle**
  * This water bottle's system can scan rather or not if any bad chemical or germs are in water or a specific liquid. The scanner can help majority of people by drinking safe and healthy water and consume other liquids with no doubt. This would make people's death risk even decrease because of the filter scanner, it boosts human's population.
