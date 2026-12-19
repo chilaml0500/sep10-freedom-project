@@ -15,4 +15,7 @@ The skills currently I've learned and helped me the best are Problem decompositi
 This skill might be one of the most significant skill for being a chemist, because Problem decomposition helps breaking down a whole chunk of ideas to making final results of the plan on what we should be doing next and what's out next step. Problem decomposition also helps me and my teammates analyze our ideas and finalizing our ideas into one.
 
 #### Growth Mindset
-This skill is the most important in every skill that involves time, patience, and our courage to ask for help. This skill also helps our thinking more clearly and not thinking or getting distracting by other non-related topics.
+This skill is the most important in every skill that involves time, patience, and our courage to ask for help. This skill also helps our thinking more clearly and not thinking or getting distracting by other unrelated topics. Using this skill, this improves my thinking and only goes to one final idea to finalize the solution and result.
+
+#### How to google
+This skill is really efficient on problems you're stuck on, or something that confuses you a lot. This skill saves time a lot and also saves peoples time because you just ask before trying it yourself. This skill helps me improves my friend's relationship by not repeating asking them "What is this?" "What do I do for this part?" and "What's the answer?". Using the skill googling, it saves my time and everyone's time.
