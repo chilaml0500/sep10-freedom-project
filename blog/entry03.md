@@ -11,5 +11,5 @@ In my stage, I'm at the fifth stage of the Engineering Design Process, where the
 ## Skills
 The skills currently I've learned and helped me the best are Problem decomposition, Growth Mindset, and How to google.
 
-### Problem decomposition
+#### Problem decomposition
 This skill might be one of the most significant skill for being a chemist, because Problem decomposition helps breaking down a whole chunk of ideas to making final results of the plan on what we should be doing next and what's out next step. Problem decomposition also helps me and my teammates analyze our ideas and finalizing our ideas into one.
