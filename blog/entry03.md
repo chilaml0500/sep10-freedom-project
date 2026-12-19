@@ -19,3 +19,6 @@ This skill is the most important in every skill that *involves time*, *patience*
 
 #### How to google
 This skill is really *efficient* on problems you're stuck on, or something that confuses you a lot. This skill saves time a lot and also saves peoples *time* because you just ask before trying it yourself. This skill helps me improve my friend's relationship by not repeating asking them **"What is this?"** **"What do I do for this part?"** and **"What's the answer?"**. Using the skill googling, it saves my time and everyone's time.
+
+## Next steps in the future
+Using all of the skills I learned to be more efficient, positive, and more organized with my thinking.
